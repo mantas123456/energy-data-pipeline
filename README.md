@@ -4,11 +4,11 @@
 [![Daily data refresh](https://github.com/mantas123456/energy-data-pipeline/actions/workflows/daily.yml/badge.svg)](https://github.com/mantas123456/energy-data-pipeline/actions/workflows/daily.yml)
 
 <!-- weekly-report:start -->
-**Last 7 days:** 2026-11-24 01:00 to 2026-12-01 00:00 (Europe/Vilnius time). Updated weekly; [full report](reports/latest.md).
+**Last 7 days:** 2026-12-01 01:00 to 2026-12-08 00:00 (Europe/Vilnius time). Updated weekly; [full report](reports/latest.md).
 
 | TSO forecast error (MAPE) | Average day-ahead price | Hours with missing data |
 |---|---|---|
-| 2.03 % (MAE 38 MW) | 239.0 EUR/MWh | 0 of 168 |
+| 1.74 % (MAE 31 MW) | 266.7 EUR/MWh | 0 of 168 |
 
 ![Last 7 days: load, TSO forecast and price profile](reports/latest.png)
 <!-- weekly-report:end -->

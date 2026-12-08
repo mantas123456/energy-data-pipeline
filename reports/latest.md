@@ -1,6 +1,6 @@
 # LT weekly report
 
-Period: 2026-11-24 01:00 to 2026-12-01 00:00 (Europe/Vilnius time), 168 hours. Generated 2026-11-30 23:42 UTC by the weekly workflow. Data: ENTSO-E Transparency Platform.
+Period: 2026-12-01 01:00 to 2026-12-08 00:00 (Europe/Vilnius time), 168 hours. Generated 2026-12-08 00:04 UTC by the weekly workflow. Data: ENTSO-E Transparency Platform.
 
 ![Load, forecast and price profile](latest.png)
 
@@ -8,8 +8,8 @@ Period: 2026-11-24 01:00 to 2026-12-01 00:00 (Europe/Vilnius time), 168 hours. G
 
 | Metric | Value |
 |---|---|
-| MAE | 38 MW |
-| MAPE | 2.03 % |
+| MAE | 31 MW |
+| MAPE | 1.74 % |
 | Hours compared | 168 of 168 |
 
 Error of the TSO's published day-ahead forecast against actual load, hour by hour. Hours missing either value are left out.
@@ -18,35 +18,35 @@ Error of the TSO's published day-ahead forecast against actual load, hour by hou
 
 No missing hours in any series.
 
-Hours with at least one series missing: 0 of 168. Hours with incomplete sub-hourly load data: 1.
+Hours with at least one series missing: 0 of 168. Hours with incomplete sub-hourly load data: 3.
 
 ## Day-ahead price
 
-Average 239.0 EUR/MWh, lowest hour 105.6, highest hour 430.9, hours below zero: 0.
+Average 266.7 EUR/MWh, lowest hour 85.2, highest hour 708.4, hours below zero: 0.
 
 | Hour (Europe/Vilnius) | Average price (EUR/MWh) |
 |---:|---:|
-| 00:00 | 175.2 |
-| 01:00 | 184.3 |
-| 02:00 | 184.2 |
-| 03:00 | 180.6 |
-| 04:00 | 183.3 |
-| 05:00 | 185.1 |
-| 06:00 | 186.7 |
-| 07:00 | 233.2 |
-| 08:00 | 261.8 |
-| 09:00 | 310.4 |
-| 10:00 | 262.6 |
-| 11:00 | 251.9 |
-| 12:00 | 250.4 |
-| 13:00 | 259.7 |
-| 14:00 | 269.1 |
-| 15:00 | 281.6 |
-| 16:00 | 293.9 |
-| 17:00 | 304.6 |
-| 18:00 | 298.4 |
-| 19:00 | 280.8 |
-| 20:00 | 259.6 |
-| 21:00 | 235.6 |
-| 22:00 | 215.2 |
-| 23:00 | 188.4 |
+| 00:00 | 177.2 |
+| 01:00 | 203.4 |
+| 02:00 | 192.6 |
+| 03:00 | 199.7 |
+| 04:00 | 193.2 |
+| 05:00 | 197.3 |
+| 06:00 | 198.5 |
+| 07:00 | 237.7 |
+| 08:00 | 287.4 |
+| 09:00 | 309.8 |
+| 10:00 | 315.7 |
+| 11:00 | 315.5 |
+| 12:00 | 308.2 |
+| 13:00 | 308.7 |
+| 14:00 | 319.7 |
+| 15:00 | 324.7 |
+| 16:00 | 345.5 |
+| 17:00 | 346.0 |
+| 18:00 | 343.5 |
+| 19:00 | 315.7 |
+| 20:00 | 290.5 |
+| 21:00 | 250.1 |
+| 22:00 | 213.4 |
+| 23:00 | 207.0 |
