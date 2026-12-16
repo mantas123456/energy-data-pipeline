@@ -1,6 +1,6 @@
 # LT electricity report
 
-Updated 2026-12-16 04:25 UTC by the scheduled pipeline. Data: ENTSO-E Transparency Platform.
+Updated 2026-12-16 19:31 UTC by the scheduled pipeline. Data: ENTSO-E Transparency Platform.
 
 ## Day-ahead load forecast, last 8 weeks
 
@@ -43,12 +43,12 @@ The table above averages over all backtest weeks. A forecast can come out ahead 
 
 ## Data quality
 
-Generated 2026-12-16 04:25 UTC
+Generated 2026-12-16 19:31 UTC
 
 | Zone | Check | Result | Detail |
 |---|---|---|---|
-| LT | load is fresh | ✅ pass | latest actual load 2026-12-16 03:00 UTC (1 h old) |
+| LT | load is fresh | ✅ pass | latest actual load 2026-12-16 19:00 UTC (1 h old) |
 | LT | no gaps in actual load | ✅ pass | 0 missing hours, longest gap 0 h (last 30 days) |
-| LT | load within 100..5000 | ✅ pass | 0 of 719 hours outside range |
-| LT | price within -500..4000 | ✅ pass | 0 of 738 hours outside range |
-| LT | complete hours | ⚠️ warn | 2 hours built from incomplete sub-hourly data |
+| LT | load within 100..5000 | ✅ pass | 0 of 720 hours outside range |
+| LT | price within -500..4000 | ✅ pass | 0 of 747 hours outside range |
+| LT | complete hours | ⚠️ warn | 3 hours built from incomplete sub-hourly data |
